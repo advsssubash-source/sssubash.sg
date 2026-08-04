@@ -1,1 +1,14 @@
-const menuBtn=document.getElementById('menuBtn');const menu=document.getElementById('menu');menuBtn.addEventListener('click',()=>menu.classList.toggle('open'));menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menu.classList.remove('open')));document.getElementById('year').textContent=new Date().getFullYear();
+const menuBtn = document.getElementById("menuBtn");
+const navigation = document.getElementById("navigation");
+
+if (menuBtn && navigation) {
+  menuBtn.addEventListener("click", () => {
+    navigation.classList.toggle("active");
+  });
+}
+
+const year = document.getElementById("currentYear");
+
+if (year) {
+  year.textContent = new Date().getFullYear();
+}
