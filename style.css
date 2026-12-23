@@ -1416,3 +1416,24 @@ html {scroll-padding-top:96px}
  .raj-line{font-size:15px;padding:11px 14px}
  .main-navigation a{font-size:16px}
 }
+
+/* Keep the full shop sign visible at every screen width. */
+.about-image-card img, .gallery-main-card img {
+  width:100%;
+  height:auto;
+  min-height:0;
+  aspect-ratio:3 / 2;
+}
+.gallery-overlay {
+  position:static;
+  align-items:center;
+  background:#073981;
+  padding:20px clamp(16px,3vw,34px);
+}
+.gallery-overlay h3 {font-size:clamp(1.1rem,3vw,1.8rem);margin:0;line-height:1.25}
+.gallery-overlay span {display:block;color:#e1f3ff;font-size:clamp(.66rem,1.6vw,.9rem);letter-spacing:.09em;margin-top:4px}
+.gallery-overlay a {flex-shrink:0}
+@media(max-width:650px){
+  .gallery-overlay {text-align:center;gap:14px}
+  .experience-badge {margin:-16px auto 0;padding:12px;text-align:center}
+}
