@@ -27,9 +27,9 @@
   <meta property="og:title" content="SS Subash | Phone, laptop and electronics repair">
   <meta property="og:description" content="Visit Sim Lim Square #02-57 for motherboard and speaker repair, pre-owned phones and laptop sales. Ask for a quote on WhatsApp.">
   <meta property="og:image" content="https://sssubash.sg/devices/showroom.webp">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ElectronicsStore","name":"SS Subash Communications & Mobiles Pte. Ltd.","url":"https://sssubash.sg/","image":"https://sssubash.sg/devices/showroom.webp","telephone":"+6582995533","email":"sssubashmobiles@gmail.com","address":{"@type":"PostalAddress","streetAddress":"1 Rochor Canal Road, #02-57, Sim Lim Square","addressLocality":"Singapore","postalCode":"188504","addressCountry":"SG"},"contactPoint":{"@type":"ContactPoint","telephone":"+6591741739","contactType":"customer support"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ElectronicsStore","openingHours":"Mo-Su 10:00-22:00","name":"SS Subash Communications & Mobiles Pte. Ltd.","url":"https://sssubash.sg/","image":"https://sssubash.sg/devices/showroom.webp","telephone":"+6582995533","email":"sssubashmobiles@gmail.com","address":{"@type":"PostalAddress","streetAddress":"1 Rochor Canal Road, #02-57, Sim Lim Square","addressLocality":"Singapore","postalCode":"188504","addressCountry":"SG"},"contactPoint":{"@type":"ContactPoint","telephone":"+6591741739","contactType":"customer support"}}</script>
 
-  <link rel="stylesheet" href="style.css?v=plus1">
+  <link rel="stylesheet" href="style.css?v=hours1">
 </head>
 
 <body>
@@ -92,6 +92,7 @@
           </a>
           <h1>Phones &amp; laptops.<br><span>Repairs &amp; sales.</span></h1>
           <p>We repair phones, laptops, speakers and other electronics down to the chip level. Visit us for pre-owned phones and laptop sales.</p>
+          <div class="shop-schedule"><strong>Open daily · 10 AM – 10 PM</strong><span>Special discounts every Sunday</span></div>
           <div class="store-actions">
             <a href="#quote">Request a quote <span aria-hidden="true">↓</span></a>
             <a href="https://wa.me/6591741739" target="_blank" rel="noopener noreferrer">WhatsApp us <span aria-hidden="true">↗</span></a>
@@ -641,8 +642,8 @@
             <input type="date" id="visit">
           </div>
           <div class="form-group full-width" id="timeGroup" hidden>
-            <label for="visitTime">Preferred time in Singapore (optional)</label>
-            <input type="time" id="visitTime">
+            <label for="visitTime">Preferred time in Singapore (10 AM – 10 PM, optional)</label>
+            <input type="time" id="visitTime" min="10:00" max="22:00">
           </div>
           <details class="preview-message"><summary>Preview WhatsApp message</summary><p id="draft"></p></details>
           <button class="booking-button" type="submit" disabled>Continue to WhatsApp ↗</button>
@@ -708,6 +709,11 @@
                 <strong>sssubashmobiles@gmail.com</strong>
               </div>
             </a>
+
+            <div class="address-item">
+              <span aria-hidden="true">🕙</span>
+              <div><small>Opening hours</small><strong>Open daily · 10 AM – 10 PM</strong><br><strong>Special discounts every Sunday</strong></div>
+            </div>
 
             <div class="address-item">
               <span>📍</span>
@@ -990,7 +996,7 @@
   </a>
 
 
-  <script src="script.js?v=plus1"></script>
+  <script src="script.js?v=hours1"></script>
 
 </body>
 </html>

@@ -1539,3 +1539,9 @@ html.night[lang=ta] .main-navigation{background:#10223b}
 .night .store-actions a{color:#092347}
 .night .store-actions a:first-child{color:white}
 @media(max-width:780px){.night .showroom-devices{margin:18px auto}}
+
+.shop-schedule{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:18px 0;font-size:.96rem;line-height:1.6}
+.shop-schedule strong{color:#164996}
+.shop-schedule span{background:#fff0c6;color:#793b00;padding:5px 12px;border-radius:10px;font-weight:750}
+.night .shop-schedule strong{color:#acd4ff}
+.night .shop-schedule span{background:#493312;color:#ffda86}
