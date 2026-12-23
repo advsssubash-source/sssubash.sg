@@ -900,7 +900,7 @@ a {
   border-radius: var(--radius-large);
   background:
     linear-gradient(rgba(5, 20, 49, 0.78), rgba(5, 20, 49, 0.84)),
-    url("service-counter.jpeg.PNG") center / cover;
+    url("devices/shop-sign.webp") center / cover;
   box-shadow: var(--shadow);
 }
 
@@ -1437,3 +1437,105 @@ html {scroll-padding-top:96px}
   .gallery-overlay {text-align:center;gap:14px}
   .experience-badge {margin:-16px auto 0;padding:12px;text-align:center}
 }
+
+/* Store controls */
+[hidden]{display:none!important}
+.utility{background:#071d3a;color:#fff}
+.tools,.shop-tools,.finder{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.tools{justify-content:flex-end;font-size:14px;line-height:1.5}
+.tools a{margin-right:auto}
+.tools button,.shop-tools button,.clear-request{background:transparent;color:inherit;border:none;min-height:44px;font-weight:600}
+.tools button{padding:0 8px}
+.tools button:first-of-type{color:#91dcff}
+.tools button:hover,.tools a:hover,.shop-tools button:hover,.task-link:hover,.clear-request:hover{text-decoration:underline}
+:focus-visible{outline:3px solid #f49e25;outline-offset:3px}
+.finder{background:var(--light);border:1px solid var(--border);padding:22px 26px;border-radius:20px;margin-top:22px}
+.finder div{margin-right:auto}
+.finder strong{font-size:20px;letter-spacing:-.03em}
+.finder p{font-size:15px;color:#495c76}
+.finder a{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 16px;font-size:15px;font-weight:700;background:#095ada;color:#fff;border-radius:12px;text-align:center}
+.finder a:hover{background:#00429f}
+.service-card{display:flex;flex-direction:column}
+.service-card p{margin-bottom:14px}
+.task-link{margin-top:auto;padding:10px 0 4px;color:#095ad6;font-size:15px;font-weight:bold}
+.preview-message,.clear-request{grid-column:1/-1}
+.preview-message summary{color:#095ad6;cursor:pointer;font-weight:700}
+#draft{white-space:pre-wrap;overflow-wrap:anywhere;padding:14px;margin-top:8px;background:white;border-radius:12px}
+.clear-request{justify-self:center;font-size:14px}
+.shop-tools{justify-content:center;gap:5px 15px;margin-top:18px}
+.shop-tools button{border-bottom:1px solid #92bbdd;color:white;font-size:14px}
+#toolStatus{display:block;margin-top:10px;overflow-wrap:anywhere}
+.faq-search{max-width:850px;margin:0 auto 20px}
+.faq-search label{display:block;font-weight:700;margin-bottom:7px}
+.faq-search input{font-size:16px;width:100%;padding:13px 18px;border:1px solid #acbed9;border-radius:14px}
+.faq-item.active .faq-answer{max-height:none}
+.form-group input,.form-group select,.form-group textarea{font:inherit;font-size:16px;min-width:0;max-width:100%}
+.form-group input[type=date],.form-group input[type=time]{min-height:52px;appearance:none}
+.booking-form{grid-template-columns:repeat(2,minmax(0,1fr))}
+.booking-button{padding-block:12px}
+.map-placeholder{min-width:0;width:100%}
+.showroom-devices{transition:transform .24s ease-out}
+@media(prefers-reduced-motion:no-preference){
+ .showroom-devices{animation:arrive .7s ease-out both;animation-fill-mode:backwards}
+ @keyframes arrive{from{opacity:.3;transform:perspective(1100px) translateY(18px) rotateY(-8deg)}to{opacity:1;transform:none}}
+}
+:lang(ta) :is(h1,h2,h3,h4,.section-label,.finder strong,.bench-row strong,.device-heading h2,.showroom h1){letter-spacing:normal;line-height:1.55}
+html[lang=ta] body{overflow-wrap:anywhere}
+html[lang=ta] .showroom h1{font-size:clamp(23px,3.1vw,40px)}
+html[lang=ta] :is(.section-heading,.about-content,.rating-summary,.booking-box,.contact-content,.final-cta-content,.bench-info) h2{font-size:clamp(22px,3vw,35px)}
+html[lang=ta] .device-card h3,html[lang=ta] .device-heading h2{font-size:21px}
+html[lang=ta] .main-navigation{gap:10px}
+html[lang=ta] .main-navigation a{font-size:13px}
+html[lang=ta] .header-content{gap:12px}
+html[lang=ta] .header-call-button{font-size:13px;padding-inline:12px}
+html[lang=ta] .bench-row strong{font-size:17px}
+@media(max-width:1250px){
+ html[lang=ta] .menu-button{display:block;order:3}
+ html[lang=ta] .header-call-button{display:none}
+ html[lang=ta] .main-navigation{display:none;position:absolute;top:82px;left:16px;right:16px;background:white;padding:14px;border-radius:18px;box-shadow:var(--shadow);gap:0;align-items:stretch;flex-direction:column;max-height:calc(100dvh - 145px);overflow:auto}
+ html[lang=ta] .main-navigation.active{display:flex}
+ html[lang=ta] .main-navigation a{font-size:15px;padding:12px}
+}
+@media(max-width:900px){
+ .main-navigation{max-height:calc(100dvh - 145px)}
+ .finder div{width:100%}
+ .finder a{flex:1}
+}
+@media(max-width:780px){
+ .finder{max-width:490px;margin:22px auto 0;padding:18px;gap:10px}
+ .finder a{font-size:14px;padding:9px}
+ .tools{gap:8px;font-size:13px}
+ .tools button{padding:0 3px}
+ .map-placeholder{padding:25px 15px}
+ .device-card a{padding-right:28px}
+ html[lang=ta] .showroom h1{font-size:clamp(22px,6.6vw,32px)}
+ html[lang=ta] .tools{font-size:12px}
+ html[lang=ta] .tools a{max-width:47%}
+ .brand-text small{letter-spacing:.01em}
+}
+@media(max-width:650px){
+ .booking-form{grid-template-columns:minmax(0,1fr)}
+ .quick-contact-grid a{min-height:78px;padding:14px}
+ .section-space{padding:54px 0}
+ .map-card{min-height:385px}
+ .finder a{min-width:110px}
+}
+@media(max-width:380px){
+ .header-content,.brand{gap:7px}
+ .brand-text small{font-size:8px}
+ .tools{gap:5px;font-size:12px}
+ html[lang=ta] .tools{font-size:11px}
+}
+html.night{color-scheme:dark;--text:#e9f1ff;--muted:#c0cde0;--border:#30435a;--light:#11233c;--shadow:0 16px 45px #02091450}
+.night body,.night .gallery-section,.night .contact-section{background:#081529}
+.night .site-header,.night .main-navigation,.night .menu-button,.night .device-card div,.night .quick-contact-grid,.night .service-card,.night .contact-information>a,.night .contact-information>div,.night .faq-item,.night #draft,.night .faq-search input,.night .form-group :is(input,textarea,select){background:#10223b;color:var(--text);border-color:var(--border)}
+html.night[lang=ta] .main-navigation{background:#10223b}
+.night .main-navigation a,.night .device-heading h2,.night .showroom h1{color:#f3f7ff}
+.night .showroom{background:#102743}
+.night .showroom-devices{mix-blend-mode:normal;mask-image:none;border-radius:26px;width:96%;margin:auto}
+.night .showroom h1 span,.night .hero-raj,.night .store-pin,.night .section-label,.night .brand-text small,.night .task-link,.night .preview-message summary,.night .text-link,.night .device-heading a,.night .device-card a{color:#87caff}
+.night .showroom-copy p,.night .device-card p,.night .finder p,.night .stock-note{color:#c0cde0}
+.night .quick-contact-grid a:hover,.night .main-navigation a:hover{background:#203654}
+.night .store-actions a{color:#092347}
+.night .store-actions a:first-child{color:white}
+@media(max-width:780px){.night .showroom-devices{margin:18px auto}}
