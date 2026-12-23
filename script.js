@@ -42,6 +42,12 @@ faqItems.forEach((item) => {
 });
 
 if (bookingForm) {
+  const repairType = document.getElementById("repairType");
+  document.querySelectorAll("[data-repair]").forEach(link => {
+    link.addEventListener("click", () => {
+      repairType.value = link.dataset.repair;
+    });
+  });
   bookingForm.addEventListener("submit", (event) => {
     event.preventDefault();
 
@@ -63,6 +69,7 @@ if (bookingForm) {
     const message =
       `Hello SS Subash Communications,%0A%0A` +
       `Name: ${encodeURIComponent(customerName)}%0A` +
+      `Service: ${encodeURIComponent(repairType.value)}%0A` +
       `Device Model: ${encodeURIComponent(phoneModel)}%0A` +
       `Problem: ${encodeURIComponent(phoneProblem)}%0A%0A` +
       `I would like to request a repair quotation.`;

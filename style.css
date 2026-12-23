@@ -1374,3 +1374,45 @@ html {scroll-padding-top:96px}
 }
 @media(max-width:370px){.store-actions a{font-size:13px;padding:10px 7px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::after,*::before{transition:none!important;animation:none!important}}
+
+/* Electronics repair and direct contact */
+.hero-raj,.raj-line {display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:16px}
+.hero-raj {color:#094daa;margin-top:10px}
+.hero-raj:hover,.raj-line:hover,.footer-contact a:hover{text-decoration:underline}
+.bench {background:#07192f;color:white;border-radius:26px;overflow:hidden;display:grid;grid-template-columns:44% 56%;margin-bottom:56px}
+.bench-art {position:relative;align-self:center;background:#041225}
+.bench-art img {width:100%;height:auto}
+.bench-art::after {content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 88%,#07192f),linear-gradient(#07192f,transparent 9% 91%,#07192f)}
+.bench-info {padding:38px clamp(26px,4vw,58px) 32px 32px;min-width:0}
+.bench-kicker {font-size:12px;font-weight:bold;letter-spacing:.15em;text-transform:uppercase;color:#7cceff}
+.bench-info h2 {font-size:clamp(32px,3.4vw,48px);letter-spacing:-.045em;line-height:1.1;margin:10px 0}
+.bench-info h2+p {color:#cadbee;margin-bottom:18px}
+.bench-row {display:grid;grid-template-columns:26px 1fr 20px;gap:15px;padding:17px 0;border-top:1px solid #30435a;color:#c6d6eb;font-size:15px;line-height:1.48}
+.bench-row strong {display:block;color:white;font-size:19px;line-height:1.25;margin-bottom:5px}
+.bench-row svg {width:25px;fill:none;stroke:#80cfff;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.6}
+.bench-row span:last-child {color:#85cdff;font-size:21px;align-self:center}
+.bench-row:hover strong,.bench-row:focus-visible strong {color:#80cfff}
+.raj-line {margin-top:10px;background:#c4ebff;color:#052041;border-radius:12px;padding:10px 18px;gap:14px}
+.form-group,.booking-form,.booking-box>div,.contact-information a>div {min-width:0}
+.form-group select {width:100%;min-height:52px;padding:12px;background:white;border:1px solid #cedaeb;border-radius:12px;font:inherit;color:var(--text)}
+.contact-information strong {overflow-wrap:anywhere}
+@media(max-width:1120px){.main-navigation {gap:12px}.header-content{gap:12px}.main-navigation a{font-size:14px}}
+@media(max-width:900px){
+ .main-navigation{gap:0}
+ .bench{grid-template-columns:1fr;max-width:620px}
+ .bench-art img{max-height:380px;object-fit:cover;object-position:50% 53%}
+ .bench-art::after{background:linear-gradient(transparent 82%,#07192f)}
+ .bench-info{padding:18px 24px 30px}
+ .bench-row{gap:10px;grid-template-columns:22px 1fr 16px}
+ .bench-row svg{width:21px}
+ .bench-row strong{font-size:17px}
+ .bench-row span:last-child{align-self:start}
+}
+@media(max-width:480px){
+ .bench-info{padding:14px 19px 24px}
+ .bench-row{grid-template-columns:21px 1fr}
+ .bench-row span:last-child{display:none}
+ .bench-row strong::after{content:" ↗";color:#80cfff}
+ .raj-line{font-size:15px;padding:11px 14px}
+ .main-navigation a{font-size:16px}
+}

@@ -10,7 +10,7 @@
 
   <meta
     name="description"
-    content="Phone and laptop repairs, second-hand mobile phones and laptop sales at SS Subash Communications &amp; Mobiles, Sim Lim Square #02-57, Singapore."
+    content="SS Subash at Sim Lim Square #02-57, Singapore. Phone and laptop motherboard repair, chip-level repair, speaker and woofer repairs, electronics service and device sales."
   >
 
   <meta
@@ -24,7 +24,7 @@
     SS Subash Communications & Mobiles Pte. Ltd.
   </title>
 
-  <link rel="stylesheet" href="style.css?v=devices1">
+  <link rel="stylesheet" href="style.css?v=repair2">
 </head>
 
 <body>
@@ -52,8 +52,9 @@
 
       <nav class="main-navigation" id="mainNavigation">
         <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#electronics">Repairs</a>
         <a href="#about">About</a>
-        <a href="#shop">Shop &amp; repair</a>
         <a href="#gallery">Gallery</a>
         <a href="#reviews">Reviews</a>
         <a href="#contact">Contact</a>
@@ -80,11 +81,12 @@
             Sim Lim Square &nbsp;·&nbsp; #02-57
           </a>
           <h1>Phones &amp; laptops.<br><span>Repairs &amp; sales.</span></h1>
-          <p>Get a repair quote, find a pre-owned phone or choose a laptop at our Singapore store.</p>
+          <p>We repair phones, laptops, speakers and other electronics down to the chip level. Visit us for pre-owned phones and laptop sales.</p>
           <div class="store-actions">
-            <a href="#shop">Explore services <span aria-hidden="true">↓</span></a>
+            <a href="#electronics">Repair services <span aria-hidden="true">↓</span></a>
             <a href="https://wa.me/6591741739" target="_blank" rel="noopener noreferrer">WhatsApp us <span aria-hidden="true">↗</span></a>
           </div>
+          <a class="hero-raj" href="tel:+6582995533">Call Raj &nbsp; +65 8299 5533 ↗</a>
         </div>
         <img class="showroom-devices" fetchpriority="high" src="devices/showroom.webp" width="1200" height="800" alt="Silver laptop and two smartphones with blue displays">
       </div>
@@ -124,6 +126,38 @@
           </article>
       </div>
       <p class="stock-note">Images are illustrative. Message us on WhatsApp for current stock and prices.</p>
+    </section>
+
+    <section class="container bench" id="electronics" aria-labelledby="bench-title">
+      <div class="bench-art">
+        <img src="devices/repair-bench.webp" loading="lazy" width="900" height="900" alt="A smartphone circuit board, a laptop and a speaker on a repair bench">
+      </div>
+      <div class="bench-info">
+        <p class="bench-kicker">Sim Lim Square &nbsp; / &nbsp; #02-57</p>
+        <h2 id="bench-title">Electronics repair</h2>
+        <p>Choose a service to request a quote.</p>
+        <a href="#quote" data-repair="Motherboard repair" class="bench-row">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4z M8 8h6v6H8z M17 8v4 M8 17h3 M14 17h3"/></svg>
+          <span><strong>Phone &amp; laptop motherboards</strong>If your phone or laptop won’t power on, charge or start up, ask us to check the motherboard.</span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <a href="#quote" data-repair="Chip-level repair" class="bench-row">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14v14H5z M9 9h6v6H9z M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3M19 9h3m-3 6h3"/></svg>
+          <span><strong>Chip-level repair</strong>We trace circuit faults and repair or replace damaged chips and small components where possible.</span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <a href="#quote" data-repair="Speaker or woofer repair" class="bench-row">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2h14v20H5z M12 17a3.5 3.5 0 1 0 0-7 3.5 3.5 0 1 0 0 7M12 7a1 1 0 1 0 0-2 1 1 0 1 0 0 2"/></svg>
+          <span><strong>Speakers, woofers &amp; subwoofers</strong>No sound, weak bass or distortion? We repair branded, local and unbranded audio systems.</span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <a href="#quote" data-repair="Other electronics repair" class="bench-row">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3v5m8-5v5M6 8h12v3a6 6 0 0 1-12 0z M12 17v4"/></svg>
+          <span><strong>Other electronics</strong>Tell us what stopped working. We’ll check whether we can repair your device and source any parts it needs.</span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <a class="raj-line" href="tel:+6582995533">Call Raj &nbsp; +65 8299 5533 <span aria-hidden="true">↗</span></a>
+      </div>
     </section>
 
     <section class="quick-contact-section">
@@ -187,7 +221,7 @@
 
           <div class="experience-badge">
             <strong>Professional</strong>
-            <span>Mobile Repair Service</span>
+            <span>Electronics Repair</span>
           </div>
 
         </div>
@@ -199,13 +233,13 @@
           </p>
 
           <h2>
-            Reliable Mobile Repair Support
+            Electronics Repair
             at Sim Lim Square
           </h2>
 
           <p>
             SS Subash Communications &amp; Mobiles Pte. Ltd. operates
-            a dedicated mobile repair service counter
+            a dedicated electronics repair counter
             at Sim Lim Square, #02-57, Singapore.
           </p>
 
@@ -520,7 +554,7 @@
     </section>
 
 
-    <section class="booking-section section-space">
+    <section class="booking-section section-space" id="quote">
 
       <div class="container booking-box">
 
@@ -542,6 +576,18 @@
         </div>
 
         <form class="booking-form" id="bookingForm">
+          <div class="form-group full-width">
+            <label for="repairType">Repair service</label>
+            <select id="repairType">
+              <option>Mobile phone repair</option>
+              <option>Laptop repair</option>
+              <option>Motherboard repair</option>
+              <option>Chip-level repair</option>
+              <option>Speaker or woofer repair</option>
+              <option>Other electronics repair</option>
+              <option>Not sure yet</option>
+            </select>
+          </div>
 
           <div class="form-group">
             <label for="customerName">
@@ -558,13 +604,13 @@
 
           <div class="form-group">
             <label for="phoneModel">
-              Phone or Laptop Model
+              Device brand / model
             </label>
 
             <input
               type="text"
               id="phoneModel"
-              placeholder="e.g. iPhone 14 Pro or Dell XPS 13"
+              placeholder="Model or device type"
               required
             >
           </div>
@@ -620,11 +666,15 @@
               <span>📞</span>
 
               <div>
-                <small>Phone Number</small>
+                <small>Store phone</small>
                 <strong>+65 9174 1739</strong>
               </div>
             </a>
 
+            <a href="tel:+6582995533">
+              <span aria-hidden="true">📞</span>
+              <div><small>Raj</small><strong>+65 8299 5533</strong></div>
+            </a>
             <a
               href="https://wa.me/6591741739"
               target="_blank"
@@ -713,6 +763,14 @@
         </div>
 
         <div class="faq-list">
+          <article class="faq-item">
+            <button type="button">Can I bring in a speaker without a brand or model number?<span>+</span></button>
+            <div class="faq-answer"><p>Yes. Send a photo of the speaker or woofer on WhatsApp and describe the fault. We can then advise you before you visit.</p></div>
+          </article>
+          <article class="faq-item">
+            <button type="button">Does a motherboard fault mean I need a new board?<span>+</span></button>
+            <div class="faq-answer"><p>Sometimes we can repair an individual chip or component. We need to inspect the board to confirm the fault, available parts and cost.</p></div>
+          </article>
 
           <article class="faq-item">
             <button type="button">
@@ -831,7 +889,7 @@
         </h3>
 
         <p>
-          Phone and laptop repairs and sales in Singapore.
+          Electronics repair, phone and laptop sales in Singapore.
         </p>
 
       </div>
@@ -851,6 +909,8 @@
       <div class="footer-links">
 
         <h4>Services</h4>
+        <a href="#electronics">Electronics repair</a>
+        <a href="#quote">Request a quote</a>
         <a href="#laptop-repair">Laptop repair</a>
         <a href="#pre-owned">Pre-owned phones</a>
         <a href="#laptops">Laptop sales</a>
@@ -866,7 +926,8 @@
 
         <h4>Contact</h4>
 
-        <p>+65 9174 1739</p>
+        <p><a href="tel:+6591741739">Store &nbsp; +65 9174 1739</a></p>
+        <p><a href="tel:+6582995533">Raj &nbsp; +65 8299 5533</a></p>
         <p>sssubashmobiles@gmail.com</p>
         <p>1 Rochor Canal Road, #02-57, Sim Lim Square, Singapore 188504</p>
 
@@ -910,7 +971,7 @@
   </a>
 
 
-  <script src="script.js?v=devices1"></script>
+  <script src="script.js?v=repair2"></script>
 
 </body>
 </html>
