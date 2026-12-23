@@ -1431,7 +1431,7 @@ html {scroll-padding-top:96px}
   padding:20px clamp(16px,3vw,34px);
 }
 .gallery-overlay h3 {font-size:clamp(1.1rem,3vw,1.8rem);margin:0;line-height:1.25}
-.gallery-overlay span {display:block;color:#e1f3ff;font-size:clamp(.66rem,1.6vw,.9rem);letter-spacing:.09em;margin-top:4px}
+.gallery-overlay span {display:block;color:#e1f3ff;font-size:clamp(9px,2.55vw,12px);letter-spacing:.025em;font-weight:600;margin-top:4px}
 .gallery-overlay a {flex-shrink:0}
 @media(max-width:650px){
   .gallery-overlay {text-align:center;gap:14px}
