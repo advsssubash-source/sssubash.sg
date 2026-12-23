@@ -10,12 +10,12 @@
 
   <meta
     name="description"
-    content="SS Subash Communications & Mobiles Pte. Ltd. provides professional mobile phone repair services, display replacement, charging repair, software solutions and mobile accessories in Singapore."
+    content="Phone and laptop repairs, second-hand mobile phones and laptop sales at SS Subash Communications &amp; Mobiles, Sim Lim Square #02-57, Singapore."
   >
 
   <meta
     name="keywords"
-    content="mobile repair Singapore, phone repair Singapore, iPhone repair, Android repair, display replacement, charging repair, SS Subash Communications"
+    content="laptop repair Singapore, second-hand phones, laptop sales, mobile repair Singapore, phone repair Singapore, iPhone repair, Android repair, display replacement, charging repair, SS Subash Communications"
   >
 
   <meta name="theme-color" content="#071b3d">
@@ -24,16 +24,10 @@
     SS Subash Communications & Mobiles Pte. Ltd.
   </title>
 
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=devices1">
 </head>
 
 <body>
-
-  <div class="page-loader" id="pageLoader">
-    <div class="loader-logo">SS</div>
-    <p>SS Subash Communications</p>
-  </div>
-
 
   <header class="site-header">
     <div class="container header-content">
@@ -49,7 +43,7 @@
 
       <button
         class="menu-button"
-        id="menuButton"
+        id="menuButton" aria-expanded="false" aria-controls="mainNavigation"
         type="button"
         aria-label="Open navigation menu"
       >
@@ -59,7 +53,7 @@
       <nav class="main-navigation" id="mainNavigation">
         <a href="#home">Home</a>
         <a href="#about">About</a>
-        <a href="#services">Services</a>
+        <a href="#shop">Shop &amp; repair</a>
         <a href="#gallery">Gallery</a>
         <a href="#reviews">Reviews</a>
         <a href="#contact">Contact</a>
@@ -78,88 +72,59 @@
 
   <main>
 
-    <section class="hero-section" id="home">
-
-      <div class="hero-background">
-        <img
-          src="service-counter.jpeg.PNG"
-          alt="SS Subash Communications mobile repair service counter"
-        >
-      </div>
-
-      <div class="hero-overlay"></div>
-
-      <div class="container hero-content">
-
-        <div class="hero-text">
-
-          <div class="hero-badge">
-            <span>★</span>
-            Trusted Mobile Repair Service in Singapore
+    <section class="showroom" id="home">
+      <div class="container showroom-layout">
+        <div class="showroom-copy">
+          <a class="store-pin" href="#contact">
+            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg>
+            Sim Lim Square &nbsp;·&nbsp; #02-57
+          </a>
+          <h1>Phones &amp; laptops.<br><span>Repairs &amp; sales.</span></h1>
+          <p>Get a repair quote, find a pre-owned phone or choose a laptop at our Singapore store.</p>
+          <div class="store-actions">
+            <a href="#shop">Explore services <span aria-hidden="true">↓</span></a>
+            <a href="https://wa.me/6591741739" target="_blank" rel="noopener noreferrer">WhatsApp us <span aria-hidden="true">↗</span></a>
           </div>
-
-          <h1>
-            Professional Mobile Repair
-            <span>Made Simple.</span>
-          </h1>
-
-          <p>
-            Expert repair solutions for iPhone and Android devices,
-            including display replacement, charging repair, audio repair,
-            software solutions and hardware diagnosis.
-          </p>
-
-          <div class="hero-buttons">
-
-            <a
-              class="primary-button"
-              href="tel:+6591741739"
-            >
-              📞 Call Now
-            </a>
-
-            <a
-              class="whatsapp-button"
-              href="https://wa.me/6591741739"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              💬 WhatsApp
-            </a>
-
-            <a
-              class="outline-button"
-              href="#services"
-            >
-              View Services
-            </a>
-
-          </div>
-
-          <div class="hero-highlights">
-
-            <div>
-              <strong>5.0 ★</strong>
-              <span>Google Rating</span>
-            </div>
-
-            <div>
-              <strong>Fast</strong>
-              <span>Repair Support</span>
-            </div>
-
-            <div>
-              <strong>Quality</strong>
-              <span>Parts &amp; Service</span>
-            </div>
-
-          </div>
-
         </div>
-
+        <img class="showroom-devices" fetchpriority="high" src="devices/showroom.webp" width="1200" height="800" alt="Silver laptop and two smartphones with blue displays">
       </div>
     </section>
 
+    <section id="shop" class="container device-shop" aria-labelledby="shop-heading">
+      <div class="device-heading">
+        <h2 id="shop-heading">Shop &amp; repair</h2>
+        <a href="#services">Phone repairs <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="device-grid">
+          <article class="device-card" id="laptop-repair">
+            <img src="devices/laptop-repair.webp" alt="Laptop components separated to show the cooling system and motherboard" width="750" height="500" decoding="async">
+            <div>
+              <h3>Laptop repair</h3>
+              <p>Screen damage, charging problems or slow performance? Tell us your model and what went wrong.</p>
+              <a href="https://wa.me/6591741739?text=Hi%20SS%20Subash%2C%20I%20need%20a%20laptop%20repair%20quote.%20My%20laptop%20model%20and%20issue%20are%3A" target="_blank" rel="noopener noreferrer" aria-label="Ask about a repair on WhatsApp">Ask about a repair <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="device-card" id="pre-owned">
+            <img src="devices/pre-owned.webp" alt="Two smartphones shown from the front and back" width="750" height="500" decoding="async">
+            <div>
+              <h3>Pre-owned phones</h3>
+              <p>Looking for a second-hand phone? Ask about available models, storage, condition and prices.</p>
+              <a href="https://wa.me/6591741739?text=Hi%20SS%20Subash%2C%20which%20second-hand%20phones%20are%20available%3F%20Please%20share%20prices%2C%20storage%20and%20condition." target="_blank" rel="noopener noreferrer" aria-label="Check phone stock on WhatsApp">Check phone stock <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="device-card" id="laptops">
+            <img src="devices/laptops.webp" alt="Open laptop with a colourful display" width="750" height="500" decoding="async">
+            <div>
+              <h3>Laptop sales</h3>
+              <p>Tell us your budget and what you’ll use it for. We’ll help you compare laptop specs and prices.</p>
+              <a href="https://wa.me/6591741739?text=Hi%20SS%20Subash%2C%20I%20am%20looking%20to%20buy%20a%20laptop.%20Could%20you%20share%20available%20models%2C%20specifications%20and%20prices%3F" target="_blank" rel="noopener noreferrer" aria-label="Ask about laptops on WhatsApp">Ask about laptops <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+      </div>
+      <p class="stock-note">Images are illustrative. Message us on WhatsApp for current stock and prices.</p>
+    </section>
 
     <section class="quick-contact-section">
 
@@ -216,7 +181,7 @@
         <div class="about-image-card">
 
           <img
-            src="service-counter.jpeg.PNG"
+            loading="lazy" src="service-counter.jpeg.PNG"
             alt="SS Subash Communications repair service workspace"
           >
 
@@ -472,7 +437,7 @@
         <div class="gallery-main-card">
 
           <img
-            src="service-counter.jpeg.PNG"
+            loading="lazy" src="service-counter.jpeg.PNG"
             alt="Professional mobile repair counter and services"
           >
 
@@ -566,7 +531,7 @@
           </p>
 
           <h2>
-            Tell Us About Your Phone Problem
+            Tell Us About Your Device
           </h2>
 
           <p>
@@ -593,26 +558,26 @@
 
           <div class="form-group">
             <label for="phoneModel">
-              Phone Brand / Model
+              Phone or Laptop Model
             </label>
 
             <input
               type="text"
               id="phoneModel"
-              placeholder="Example: iPhone 14 Pro"
+              placeholder="e.g. iPhone 14 Pro or Dell XPS 13"
               required
             >
           </div>
 
           <div class="form-group full-width">
             <label for="phoneProblem">
-              Phone Problem
+              Device Problem
             </label>
 
             <textarea
               id="phoneProblem"
               rows="4"
-              placeholder="Describe the phone problem"
+              placeholder="Describe the device problem"
               required
             ></textarea>
           </div>
@@ -646,7 +611,7 @@
 
           <p>
             Contact us before visiting to check repair availability
-            and discuss your mobile phone problem.
+            and discuss your device issue.
           </p>
 
           <div class="contact-information">
@@ -757,7 +722,7 @@
 
             <div class="faq-answer">
               <p>
-                Call or WhatsApp us with your phone model and problem.
+                Call or WhatsApp us with your device model and problem.
                 We will provide initial guidance based on the information given.
               </p>
             </div>
@@ -821,7 +786,7 @@
           </p>
 
           <h2>
-            Contact Our Mobile Repair Service
+            Contact Our Store
           </h2>
         </div>
 
@@ -866,7 +831,7 @@
         </h3>
 
         <p>
-          Professional mobile repair solutions in Singapore.
+          Phone and laptop repairs and sales in Singapore.
         </p>
 
       </div>
@@ -877,7 +842,7 @@
 
         <a href="#home">Home</a>
         <a href="#about">About Us</a>
-        <a href="#services">Services</a>
+        <a href="#shop">Shop &amp; repair</a>
         <a href="#gallery">Gallery</a>
         <a href="#contact">Contact</a>
 
@@ -886,6 +851,9 @@
       <div class="footer-links">
 
         <h4>Services</h4>
+        <a href="#laptop-repair">Laptop repair</a>
+        <a href="#pre-owned">Pre-owned phones</a>
+        <a href="#laptops">Laptop sales</a>
 
         <a href="#services">Display Replacement</a>
         <a href="#services">Charging Repair</a>
@@ -942,7 +910,7 @@
   </a>
 
 
-  <script src="script.js"></script>
+  <script src="script.js?v=devices1"></script>
 
 </body>
 </html>

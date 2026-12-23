@@ -1,17 +1,9 @@
-const pageLoader = document.getElementById("pageLoader");
 const menuButton = document.getElementById("menuButton");
 const mainNavigation = document.getElementById("mainNavigation");
 const currentYear = document.getElementById("currentYear");
 const bookingForm = document.getElementById("bookingForm");
 const faqItems = document.querySelectorAll(".faq-item");
 
-window.addEventListener("load", () => {
-  if (pageLoader) {
-    setTimeout(() => {
-      pageLoader.classList.add("hidden");
-    }, 500);
-  }
-});
 
 if (currentYear) {
   currentYear.textContent = new Date().getFullYear();
@@ -19,13 +11,17 @@ if (currentYear) {
 
 if (menuButton && mainNavigation) {
   menuButton.addEventListener("click", () => {
-    mainNavigation.classList.toggle("active");
+    const open = mainNavigation.classList.toggle("active");
+    menuButton.setAttribute("aria-expanded", String(open));
+    menuButton.setAttribute("aria-label", open ? "Close navigation menu" : "Open navigation menu");
     document.body.classList.toggle("menu-open");
   });
 
   mainNavigation.querySelectorAll("a").forEach((link) => {
     link.addEventListener("click", () => {
       mainNavigation.classList.remove("active");
+      menuButton.setAttribute("aria-expanded", "false");
+      menuButton.setAttribute("aria-label", "Open navigation menu");
       document.body.classList.remove("menu-open");
     });
   });
@@ -67,7 +63,7 @@ if (bookingForm) {
     const message =
       `Hello SS Subash Communications,%0A%0A` +
       `Name: ${encodeURIComponent(customerName)}%0A` +
-      `Phone Model: ${encodeURIComponent(phoneModel)}%0A` +
+      `Device Model: ${encodeURIComponent(phoneModel)}%0A` +
       `Problem: ${encodeURIComponent(phoneProblem)}%0A%0A` +
       `I would like to request a repair quotation.`;
 
