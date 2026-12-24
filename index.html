@@ -122,7 +122,9 @@
           </a>
           <h1>Phones &amp; laptops.<br><span>Repairs &amp; sales.</span></h1>
           <p>We repair phones, laptops, speakers and other electronics down to the chip level. Visit us for pre-owned phones and laptop sales.</p>
-          <div class="shop-schedule"><b class="it-en">Both stores</b><b class="it-ta" lang="ta">இரண்டு கடைகளும்</b><strong>Open daily · 10 AM – 10 PM</strong><span>Sim Lim Square · <b>Special discounts every Sunday</b></span></div>
+          <div class="shop-schedule"><b>Sim Lim Square</b><strong>Open daily · 10 AM – 10 PM</strong></div>
+          <div class="shop-schedule"><b>Sungei Tengah Lodge</b><strong>Open daily · 3 PM – 11 PM</strong></div>
+          <div class="shop-schedule"><span>Sim Lim Square · <b>Special discounts every Sunday</b></span></div>
           <div class="store-actions">
             <a href="#quote">Request a quote <span aria-hidden="true">↓</span></a>
             <a href="https://wa.me/6591741739" target="_blank" rel="noopener noreferrer">WhatsApp us <span aria-hidden="true">↗</span></a>
@@ -725,7 +727,13 @@
             <input type="date" id="visit">
           </div>
           <div class="form-group full-width" id="timeGroup" hidden>
-            <label for="visitTime">Preferred time in Singapore (10 AM – 10 PM, optional)</label>
+            <label for="visitStore">Choose a store</label>
+            <select id="visitStore">
+              <option value="Sim Lim Square">Sim Lim Square · #02-57</option>
+              <option value="Sungei Tengah Lodge">Sungei Tengah Lodge · #01-12</option>
+            </select>
+            <label for="visitTime">Preferred time in Singapore (optional)</label>
+            <strong id="visitHours" aria-live="polite">Open daily · 10 AM – 10 PM</strong>
             <input type="time" id="visitTime" min="10:00" max="22:00">
           </div>
           <details class="preview-message"><summary>Preview WhatsApp message</summary><p id="draft"></p></details>
@@ -800,7 +808,7 @@
 
             <div class="address-item">
               <span aria-hidden="true">📍</span>
-              <div><small>Sungei Tengah Lodge</small><strong><span class="it-en">Inside Crescent Mobile</span><span class="it-ta" lang="ta">Crescent Mobile கடையின் உள்ளே</span></strong><br><strong>Open daily · 10 AM – 10 PM</strong></div>
+              <div><small>Sungei Tengah Lodge</small><strong><span class="it-en">Inside Crescent Mobile</span><span class="it-ta" lang="ta">Crescent Mobile கடையின் உள்ளே</span></strong><br><strong>Open daily · 3 PM – 11 PM</strong></div>
             </div>
 
           </div>
@@ -1074,7 +1082,7 @@
   </a>
 
 
-  <script src="script.js?v=hours1"></script>
+  <script src="script.js?v=branchhours2"></script>
 
   <script>
     document.getElementById('copyLodge').onclick = async () => {
