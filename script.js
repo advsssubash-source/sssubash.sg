@@ -1,5 +1,8 @@
 "use strict";
 const tamil = {
+  "Open daily · 3 PM – 11 PM": "தினமும் பிற்பகல் 3 மணி முதல் இரவு 11 மணி வரை",
+  "Choose a store": "கடையைத் தேர்வு செய்யுங்கள்",
+  "Preferred time in Singapore (optional)": "வர விரும்பும் நேரம் (சிங்கப்பூர் நேரம், விருப்பம்)",
   "Home": "முகப்பு",
   "Shop": "கடை",
   "Repairs": "பழுதுபார்ப்பு",
@@ -298,11 +301,20 @@ function message() {
     lines.push(pick("Could you give me a repair estimate?","பழுது பார்க்க எவ்வளவு செலவாகும்?"));
   }
   field(pick("Details","விவரம்"),byId("phoneProblem").value.trim());
+  if(visit.value && byId("visitStore"))field(pick("Store","கடை"),byId("visitStore").value);
   if(visit.value)field(pick("Please confirm this visit (SGT)","வருகையை உறுதிப்படுத்தவும் (சிங்கப்பூர் நேரம்)"),visit.value+" "+byId("visitTime").value);
   return lines.join("\n");
 }
 function preview(){
   byId("timeGroup").hidden=!visit.value;
+  const store=byId("visitStore"), time=byId("visitTime");
+  if(store){
+    const lodge=store.value==="Sungei Tengah Lodge";
+    time.disabled=!visit.value;
+    time.min=lodge?"15:00":"10:00";
+    time.max=lodge?"23:00":"22:00";
+    byId("visitHours").textContent=tr(lodge?"Open daily · 3 PM – 11 PM":"Open daily · 10 AM – 10 PM");
+  }
   byId("draft").textContent=message();
 }
 service.onchange=()=>configure();
