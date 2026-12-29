@@ -204,21 +204,38 @@ const root = document.documentElement;
 function preference(key,value) {
   try { if(value===undefined) return localStorage.getItem(key); localStorage.setItem(key,value); } catch {}
 }
-let isTamil = preference("ss-lang")==="ta";
-const tr = text => isTamil ? tamil[text] || text : text;
-const pick = (en,ta) => isTamil ? ta : en;
+Object.assign(tamil, {
+  "Select language":"மொழியைத் தேர்வு செய்யவும்", "Copied":"நகலெடுக்கப்பட்டது",
+  "Hello Subash,":"வணக்கம் சுபாஷ்,", "Model":"மாடல்", "Main issue":"முக்கிய பிரச்சனை",
+  "Please share available models and prices.":"இருப்பில் உள்ள மாடல்களையும் விலையையும் சொல்லுங்கள்.",
+  "Could you give me a repair estimate?":"பழுது பார்க்க எவ்வளவு செலவாகும்?",
+  "Business websites":"வணிக இணையதளங்கள்", "Android & iOS apps":"Android & iOS செயலிகள்",
+  "Online stores":"ஆன்லைன் கடைகள்", "Business software":"வணிக மென்பொருள்",
+  "Business":"தொழில்", "Features":"வசதிகள்", "Preferred launch date":"தொடங்க விரும்பும் தேதி",
+  "Storage and condition":"சேமிப்புத் திறன் மற்றும் நிலை", "Specifications":"விவரக்குறிப்புகள்",
+  "Please send a quote.":"விலை விவரங்களை அனுப்பவும்."
+});
+const language = byId("language");
+const savedLanguage = preference("ss-lang");
+const locales = typeof shopLanguages === "undefined" ? [] : shopLanguages;
+const translations = typeof shopTranslations === "undefined" ? {} : shopTranslations;
+let locale = ["en","ta",...locales].includes(savedLanguage) ? savedLanguage : "en";
+const hasTranslation = key => Object.hasOwn(tamil,key) || Object.hasOwn(translations,key);
+const tr = text => locale === "ta" ? tamil[text] || text :
+  translations[text]?.[locales.indexOf(locale)] || text;
+const pick = (en,ta) => locale === "ta" ? ta : tr(en);
 const originals=[];
 const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
 while(walker.nextNode()) {
   const node=walker.currentNode;
   const key=node.data.trim().replace(/\s+/g," ");
-  if(Object.hasOwn(tamil,key)) originals.push([node,key,node.data]);
+  if(!node.parentElement.closest("script,style,.it-ta,#language") && hasTranslation(key)) originals.push([node,key,node.data]);
 }
 const attributes=[];
-for(const el of all("[placeholder],[aria-label]")) {
-  for(const attr of ["placeholder","aria-label"]) {
+for(const el of all("[placeholder],[aria-label],[alt]")) {
+  for(const attr of ["placeholder","aria-label","alt"]) {
     const val=el.getAttribute(attr);
-    if(val && Object.hasOwn(tamil,val)) attributes.push([el,attr,val]);
+    if(val && hasTranslation(val)) attributes.push([el,attr,val]);
   }
 }
 const menu=byId("mainNavigation"), toggle=byId("menuButton");
@@ -233,7 +250,7 @@ all("header a").forEach(a=>a.addEventListener("click",()=>showMenu(false)));
 document.addEventListener("keydown",e=>{
   if(e.key==="Escape" && menu.classList.contains("active")) {showMenu(false);toggle.focus();}
 });
-window.addEventListener("resize",()=>{if(innerWidth>(isTamil?1250:900)) showMenu(false)});
+window.addEventListener("resize",()=>{if(innerWidth>(locale==="en"?900:1250)) showMenu(false)});
 byId("currentYear").textContent=new Date().getFullYear();
 function theme(dark) {
   root.classList.toggle("night",dark);
@@ -332,17 +349,43 @@ form.onsubmit=e=>{
   visit.min=sgDate();
   if(form.reportValidity()) window.open("https://wa.me/6591741739?text="+encodeURIComponent(message()),"_blank","noopener,noreferrer");
 };
-function renderLanguage(){
-  root.lang=isTamil?"ta":"en";
-  originals.forEach(([node,key,raw])=>node.data=isTamil?raw.replace(raw.trim(),tr(key)):raw);
-  attributes.forEach(([el,key,value])=>el.setAttribute(key,tr(value)));
-  byId("language").textContent=pick("தமிழ்","English");
-  byId("language").lang=pick("ta","en");
-  byId("toolStatus").textContent="";
-  byId("questionSearch").value="";showMenu(false);configure(true);filterQuestions();
+
+const enquiries = all("a[data-enquiry]").map(a=>[a,a.href]);
+function updateEnquiries(){
+  for(const [link,original] of enquiries){
+    if(locale==="en"){link.href=original;continue;}
+    const item=link.dataset.enquiry;
+    const lines=[tr("Hello Subash,"),tr(item)];
+    if(item==="Laptop repair"){
+      lines.push(tr("Could you give me a repair estimate?"),tr("Model")+":",tr("Main issue")+":");
+    } else if(item.startsWith("Buy")){
+      lines.push(tr("Please share available models and prices."),
+        tr(item==="Buy a laptop"?"Specifications":"Storage and condition")+"?");
+    } else {
+      lines.push(tr("Please send a quote."),...["Business","Features","Preferred launch date"].map(k=>tr(k)+":"));
+    }
+    const url=new URL(original);
+    url.searchParams.set("text",lines.join("\n"));
+    link.href=url.href;
+  }
 }
-byId("language").onclick=()=>{
-  isTamil=!isTamil;preference("ss-lang",isTamil?"ta":"en");renderLanguage();
+function renderLanguage(){
+  root.lang=locale;
+  language.value=locale;
+  originals.forEach(([node,key,raw])=>node.data=locale==="en"?raw:raw.replace(raw.trim(),()=>tr(key)));
+  attributes.forEach(([el,key,value])=>el.setAttribute(key,tr(value)));
+  byId("toolStatus").textContent="";
+  byId("lodgeStatus").textContent="";
+  byId("questionSearch").value="";
+  showMenu(false);
+  configure(true);
+  filterQuestions();
+  updateEnquiries();
+}
+language.onchange=()=>{
+  locale=language.value;
+  preference("ss-lang",locale);
+  renderLanguage();
 };
 renderLanguage();
 

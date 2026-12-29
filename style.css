@@ -1479,22 +1479,22 @@ html {scroll-padding-top:96px}
  .showroom-devices{animation:arrive .7s ease-out both;animation-fill-mode:backwards}
  @keyframes arrive{from{opacity:.3;transform:perspective(1100px) translateY(18px) rotateY(-8deg)}to{opacity:1;transform:none}}
 }
-:lang(ta) :is(h1,h2,h3,h4,.section-label,.finder strong,.bench-row strong,.device-heading h2,.showroom h1){letter-spacing:normal;line-height:1.55}
-html[lang=ta] body{overflow-wrap:anywhere}
-html[lang=ta] .showroom h1{font-size:clamp(23px,3.1vw,40px)}
-html[lang=ta] :is(.section-heading,.about-content,.rating-summary,.booking-box,.contact-content,.final-cta-content,.bench-info) h2{font-size:clamp(22px,3vw,35px)}
-html[lang=ta] .device-card h3,html[lang=ta] .device-heading h2{font-size:21px}
-html[lang=ta] .main-navigation{gap:10px}
-html[lang=ta] .main-navigation a{font-size:13px}
-html[lang=ta] .header-content{gap:12px}
-html[lang=ta] .header-call-button{font-size:13px;padding-inline:12px}
-html[lang=ta] .bench-row strong{font-size:17px}
+html:not([lang=en]) :is(h1,h2,h3,h4,.section-label,.finder strong,.bench-row strong,.device-heading h2,.showroom h1){letter-spacing:normal;line-height:1.55}
+html:not([lang=en]) body{overflow-wrap:anywhere}
+html:not([lang=en]) .showroom h1{font-size:clamp(23px,3.1vw,40px)}
+html:not([lang=en]) :is(.section-heading,.about-content,.rating-summary,.booking-box,.contact-content,.final-cta-content,.bench-info) h2{font-size:clamp(22px,3vw,35px)}
+html:not([lang=en]) .device-card h3,html:not([lang=en]) .device-heading h2{font-size:21px}
+html:not([lang=en]) .main-navigation{gap:10px}
+html:not([lang=en]) .main-navigation a{font-size:13px}
+html:not([lang=en]) .header-content{gap:12px}
+html:not([lang=en]) .header-call-button{font-size:13px;padding-inline:12px}
+html:not([lang=en]) .bench-row strong{font-size:17px}
 @media(max-width:1250px){
- html[lang=ta] .menu-button{display:block;order:3}
- html[lang=ta] .header-call-button{display:none}
- html[lang=ta] .main-navigation{display:none;position:absolute;top:82px;left:16px;right:16px;background:white;padding:14px;border-radius:18px;box-shadow:var(--shadow);gap:0;align-items:stretch;flex-direction:column;max-height:calc(100dvh - 145px);overflow:auto}
- html[lang=ta] .main-navigation.active{display:flex}
- html[lang=ta] .main-navigation a{font-size:15px;padding:12px}
+ html:not([lang=en]) .menu-button{display:block;order:3}
+ html:not([lang=en]) .header-call-button{display:none}
+ html:not([lang=en]) .main-navigation{display:none;position:absolute;top:82px;left:16px;right:16px;background:white;padding:14px;border-radius:18px;box-shadow:var(--shadow);gap:0;align-items:stretch;flex-direction:column;max-height:calc(100dvh - 145px);overflow:auto}
+ html:not([lang=en]) .main-navigation.active{display:flex}
+ html:not([lang=en]) .main-navigation a{font-size:15px;padding:12px}
 }
 @media(max-width:900px){
  .main-navigation{max-height:calc(100dvh - 145px)}
@@ -1508,9 +1508,9 @@ html[lang=ta] .bench-row strong{font-size:17px}
  .tools button{padding:0 3px}
  .map-placeholder{padding:25px 15px}
  .device-card a{padding-right:28px}
- html[lang=ta] .showroom h1{font-size:clamp(22px,6.6vw,32px)}
- html[lang=ta] .tools{font-size:12px}
- html[lang=ta] .tools a{max-width:47%}
+ html:not([lang=en]) .showroom h1{font-size:clamp(22px,6.6vw,32px)}
+ html:not([lang=en]) .tools{font-size:12px}
+ html:not([lang=en]) .tools a{max-width:47%}
  .brand-text small{letter-spacing:.01em}
 }
 @media(max-width:650px){
@@ -1524,12 +1524,12 @@ html[lang=ta] .bench-row strong{font-size:17px}
  .header-content,.brand{gap:7px}
  .brand-text small{font-size:8px}
  .tools{gap:5px;font-size:12px}
- html[lang=ta] .tools{font-size:11px}
+ html:not([lang=en]) .tools{font-size:11px}
 }
 html.night{color-scheme:dark;--text:#e9f1ff;--muted:#c0cde0;--border:#30435a;--light:#11233c;--shadow:0 16px 45px #02091450}
 .night body,.night .gallery-section,.night .contact-section{background:#081529}
 .night .site-header,.night .main-navigation,.night .menu-button,.night .device-card div,.night .quick-contact-grid,.night .service-card,.night .contact-information>a,.night .contact-information>div,.night .faq-item,.night #draft,.night .faq-search input,.night .form-group :is(input,textarea,select){background:#10223b;color:var(--text);border-color:var(--border)}
-html.night[lang=ta] .main-navigation{background:#10223b}
+html.night:not([lang=en]) .main-navigation{background:#10223b}
 .night .main-navigation a,.night .device-heading h2,.night .showroom h1{color:#f3f7ff}
 .night .showroom{background:#102743}
 .night .showroom-devices{mix-blend-mode:normal;mask-image:none;border-radius:26px;width:96%;margin:auto}
@@ -1545,3 +1545,15 @@ html.night[lang=ta] .main-navigation{background:#10223b}
 .shop-schedule span{background:#fff0c6;color:#793b00;padding:5px 12px;border-radius:10px;font-weight:750}
 .night .shop-schedule strong{color:#acd4ff}
 .night .shop-schedule span{background:#493312;color:#ffda86}
+
+
+#language{font:inherit;font-weight:600;color:#a5e4ff;border:1px solid #74c6ec88;border-radius:10px;background:#102844;min-height:44px;padding:4px 8px;max-width:45%;cursor:pointer;color-scheme:dark}
+#language:focus-visible{outline:3px solid #91dcff;outline-offset:2px}
+html:is([lang=my],[lang=hi]) body{line-height:1.75;letter-spacing:normal}
+html[lang=my] :is(button,select,.task-link,.main-navigation a){line-height:1.8;letter-spacing:normal}
+@media(max-width:600px){
+ .tools{flex-wrap:nowrap;gap:6px;padding-block:4px}
+ .tools a,.tools button{min-width:0;flex:1;white-space:normal;overflow-wrap:anywhere}
+ .tools button{text-align:right}
+ #language{padding-inline:5px;width:39%;font-size:13px}
+}
