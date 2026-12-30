@@ -206,6 +206,7 @@ function preference(key,value) {
 }
 Object.assign(tamil, {
   "Select language":"மொழியைத் தேர்வு செய்யவும்", "Copied":"நகலெடுக்கப்பட்டது",
+  "Main branch · Level 2, #02-57 · Look for RAJ MOBILES":"முதன்மைக் கிளை · 2வது தளம், #02-57 · RAJ MOBILES கடையைத் தேடுங்கள்",
   "Hello Subash,":"வணக்கம் சுபாஷ்,", "Model":"மாடல்", "Main issue":"முக்கிய பிரச்சனை",
   "Please share available models and prices.":"இருப்பில் உள்ள மாடல்களையும் விலையையும் சொல்லுங்கள்.",
   "Could you give me a repair estimate?":"பழுது பார்க்க எவ்வளவு செலவாகும்?",
@@ -389,7 +390,7 @@ language.onchange=()=>{
 };
 renderLanguage();
 
-const address="1 Rochor Canal Road, #02-57, Sim Lim Square, Singapore 188504";
+const address="Main branch · Level 2, #02-57 · Look for RAJ MOBILES\n1 Rochor Canal Road, Sim Lim Square, Singapore 188504";
 const siteUrl="https://sssubash.sg/";
 const statusBox=byId("toolStatus");
 async function copy(text) {
