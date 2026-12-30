@@ -1,6 +1,7 @@
 // Each row follows the language order below. English keys also serve as fallback text.
 const shopLanguages = ["ms", "zh-Hans", "hi", "my", "fil"];
 const shopTranslations = {
+  "Main branch · Level 2, #02-57 · Look for RAJ MOBILES": ["Cawangan utama · Tingkat 2, #02-57 · Cari RAJ MOBILES","总店 · 2楼，#02-57 · 请认准 RAJ MOBILES","मुख्य शाखा · दूसरी मंज़िल, #02-57 · RAJ MOBILES देखें","ပင်မဆိုင်ခွဲ · ဒုတိယထပ်၊ #02-57 · RAJ MOBILES ဆိုင်ကို ရှာပါ","Pangunahing sangay · Level 2, #02-57 · Hanapin ang RAJ MOBILES"],
   "Open daily · 3 PM – 11 PM": ["Setiap hari · 3 ptg – 11 mlm", "每天 15:00–23:00", "रोज़ 3 बजे दोपहर से 11 बजे रात तक", "နေ့စဉ် ညနေ ၃ မှ ည ၁၁ အထိ", "Araw-araw · 3 PM – 11 PM"],
   "Choose a store": ["Pilih kedai", "选择门店", "दुकान चुनें", "ဆိုင်ရွေးပါ", "Pumili ng tindahan"],
   "Preferred time in Singapore (optional)": ["Masa pilihan di Singapura (pilihan)", "期望时间（新加坡时间，选填）", "पसंदीदा समय (सिंगापुर, वैकल्पिक)", "လာလိုချိန် (စင်ကာပူစံတော်ချိန်၊ မဖြည့်လည်းရ)", "Gustong oras sa Singapore (opsyonal)"],
